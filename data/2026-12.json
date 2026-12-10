@@ -126,6 +126,13 @@
             "eind": "11:48",
             "type": "Standaard",
             "commentaar": ""
+          },
+          {
+            "id": "83e1efd9",
+            "begin": "13:00",
+            "eind": "16:00",
+            "type": "Teamvergadering",
+            "commentaar": "Groot team roze shiften gedoe"
           }
         ]
       }
