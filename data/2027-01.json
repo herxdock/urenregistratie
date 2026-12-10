@@ -1,0 +1,17 @@
+{
+  "2027-01-01": {
+    "users": {
+      "Rosita": {
+        "shifts": [
+          {
+            "id": "c2ba887a",
+            "begin": "08:00",
+            "eind": "12:48",
+            "type": "VERLOF",
+            "commentaar": ""
+          }
+        ]
+      }
+    }
+  }
+}
