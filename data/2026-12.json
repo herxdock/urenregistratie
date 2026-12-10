@@ -381,5 +381,20 @@
         ]
       }
     }
+  },
+  "2026-12-29": {
+    "users": {
+      "Rosita": {
+        "shifts": [
+          {
+            "id": "a6e10467",
+            "begin": "08:00",
+            "eind": "12:48",
+            "type": "VERLOF",
+            "commentaar": ""
+          }
+        ]
+      }
+    }
   }
 }
