@@ -248,21 +248,6 @@
       }
     }
   },
-  "2026-12-16": {
-    "users": {
-      "Rosita": {
-        "shifts": [
-          {
-            "id": "a9465b83",
-            "begin": "07:00",
-            "eind": "11:48",
-            "type": "VERLOF",
-            "commentaar": ""
-          }
-        ]
-      }
-    }
-  },
   "2026-12-17": {
     "users": {
       "Rosita": {
