@@ -297,13 +297,6 @@
       "Rosita": {
         "shifts": [
           {
-            "id": "a06ee513",
-            "begin": "07:00",
-            "eind": "08:55",
-            "type": "Standaard",
-            "commentaar": ""
-          },
-          {
             "id": "9553deaa",
             "begin": "12:00",
             "eind": "14:24",
