@@ -422,6 +422,13 @@
             "eind": "08:55",
             "type": "Standaard",
             "commentaar": ""
+          },
+          {
+            "id": "1d712db3",
+            "begin": "12:00",
+            "eind": "14:24",
+            "type": "VERLOF",
+            "commentaar": "Namiddag"
           }
         ]
       }
