@@ -298,10 +298,10 @@
         "shifts": [
           {
             "id": "9553deaa",
-            "begin": "12:00",
-            "eind": "14:24",
-            "type": "VERLOF",
-            "commentaar": "Namiddag"
+            "begin": "15:10",
+            "eind": "18:30",
+            "type": "Standaard",
+            "commentaar": ""
           }
         ]
       }
