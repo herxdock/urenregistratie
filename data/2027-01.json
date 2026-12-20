@@ -135,6 +135,13 @@
             "eind": "12:00",
             "type": "Teamvergadering",
             "commentaar": "Groot team"
+          },
+          {
+            "id": "08948ddc",
+            "begin": "15:15",
+            "eind": "17:00",
+            "type": "Standaard",
+            "commentaar": ""
           }
         ]
       }
