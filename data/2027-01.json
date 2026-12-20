@@ -190,5 +190,20 @@
         ]
       }
     }
+  },
+  "2027-01-15": {
+    "users": {
+      "Rosita": {
+        "shifts": [
+          {
+            "id": "b1c6dee4",
+            "begin": "06:55",
+            "eind": "08:55",
+            "type": "Standaard",
+            "commentaar": ""
+          }
+        ]
+      }
+    }
   }
 }
