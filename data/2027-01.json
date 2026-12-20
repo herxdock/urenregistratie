@@ -346,5 +346,20 @@
         ]
       }
     }
+  },
+  "2027-01-28": {
+    "users": {
+      "Rosita": {
+        "shifts": [
+          {
+            "id": "09991ded",
+            "begin": "08:55",
+            "eind": "12:55",
+            "type": "Poets",
+            "commentaar": ""
+          }
+        ]
+      }
+    }
   }
 }
