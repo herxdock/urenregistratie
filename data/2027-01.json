@@ -65,5 +65,20 @@
         ]
       }
     }
+  },
+  "2027-01-07": {
+    "users": {
+      "Rosita": {
+        "shifts": [
+          {
+            "id": "ad926754",
+            "begin": "08:55",
+            "eind": "12:55",
+            "type": "Poets",
+            "commentaar": ""
+          }
+        ]
+      }
+    }
   }
 }
