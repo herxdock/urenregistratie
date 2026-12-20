@@ -220,5 +220,20 @@
         ]
       }
     }
+  },
+  "2027-01-19": {
+    "users": {
+      "Rosita": {
+        "shifts": [
+          {
+            "id": "938dce17",
+            "begin": "08:00",
+            "eind": "10:24",
+            "type": "VERLOF",
+            "commentaar": ""
+          }
+        ]
+      }
+    }
   }
 }
