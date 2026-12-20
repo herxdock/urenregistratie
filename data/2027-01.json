@@ -231,6 +231,13 @@
             "eind": "10:24",
             "type": "VERLOF",
             "commentaar": ""
+          },
+          {
+            "id": "cd9b9edf",
+            "begin": "15:15",
+            "eind": "17:00",
+            "type": "Standaard",
+            "commentaar": ""
           }
         ]
       }
