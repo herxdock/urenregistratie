@@ -128,6 +128,13 @@
             "eind": "08:55",
             "type": "Standaard",
             "commentaar": ""
+          },
+          {
+            "id": "d7b191aa",
+            "begin": "08:55",
+            "eind": "12:00",
+            "type": "Teamvergadering",
+            "commentaar": "Groot team"
           }
         ]
       }
