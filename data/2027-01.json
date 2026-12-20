@@ -39,6 +39,13 @@
             "eind": "11:00",
             "type": "Teamvergadering",
             "commentaar": ""
+          },
+          {
+            "id": "64a53cf5",
+            "begin": "15:15",
+            "eind": "17:00",
+            "type": "Standaard",
+            "commentaar": ""
           }
         ]
       }
