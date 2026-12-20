@@ -50,5 +50,20 @@
         ]
       }
     }
+  },
+  "2027-01-06": {
+    "users": {
+      "Rosita": {
+        "shifts": [
+          {
+            "id": "556fac5c",
+            "begin": "12:00",
+            "eind": "18:30",
+            "type": "Standaard",
+            "commentaar": ""
+          }
+        ]
+      }
+    }
   }
 }
