@@ -87,5 +87,20 @@
         ]
       }
     }
+  },
+  "2027-01-08": {
+    "users": {
+      "Rosita": {
+        "shifts": [
+          {
+            "id": "b99aa5b4",
+            "begin": "07:30",
+            "eind": "08:50",
+            "type": "Standaard",
+            "commentaar": ""
+          }
+        ]
+      }
+    }
   }
 }
