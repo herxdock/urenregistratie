@@ -28,5 +28,20 @@
         ]
       }
     }
+  },
+  "2027-01-05": {
+    "users": {
+      "Rosita": {
+        "shifts": [
+          {
+            "id": "984d20fc",
+            "begin": "08:55",
+            "eind": "11:00",
+            "type": "Teamvergadering",
+            "commentaar": ""
+          }
+        ]
+      }
+    }
   }
 }
