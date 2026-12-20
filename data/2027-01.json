@@ -331,5 +331,20 @@
         ]
       }
     }
+  },
+  "2027-01-27": {
+    "users": {
+      "Rosita": {
+        "shifts": [
+          {
+            "id": "ad3baf86",
+            "begin": "07:00",
+            "eind": "08:55",
+            "type": "Standaard",
+            "commentaar": ""
+          }
+        ]
+      }
+    }
   }
 }
