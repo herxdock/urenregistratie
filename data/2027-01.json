@@ -76,6 +76,13 @@
             "eind": "12:55",
             "type": "Poets",
             "commentaar": ""
+          },
+          {
+            "id": "3d475658",
+            "begin": "15:15",
+            "eind": "17:00",
+            "type": "Standaard",
+            "commentaar": ""
           }
         ]
       }
