@@ -242,5 +242,20 @@
         ]
       }
     }
+  },
+  "2027-01-20": {
+    "users": {
+      "Rosita": {
+        "shifts": [
+          {
+            "id": "936d2ae8",
+            "begin": "07:00",
+            "eind": "09:00",
+            "type": "Standaard",
+            "commentaar": "Mollies Poederlee"
+          }
+        ]
+      }
+    }
   }
 }
