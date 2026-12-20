@@ -268,6 +268,13 @@
             "eind": "13:00",
             "type": "Poets",
             "commentaar": ""
+          },
+          {
+            "id": "5feed737",
+            "begin": "15:15",
+            "eind": "17:00",
+            "type": "Standaard",
+            "commentaar": ""
           }
         ]
       }
